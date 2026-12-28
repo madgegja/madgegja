@@ -532,5 +532,5 @@ Zendesk Raw JSON (12,920건)
 </p>
 
 <p align="center">
-  <sub>Last updated: 2026-12-21 (KST)</sub>
+  <sub>Last updated: 2026-12-28 (KST)</sub>
 </p>
